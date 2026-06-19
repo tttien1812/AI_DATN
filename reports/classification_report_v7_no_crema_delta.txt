@@ -1,0 +1,17 @@
+FINAL HELD-OUT TEST RESULT
+TEST LOSS: 0.2064
+TEST ACCURACY: 93.96%
+
+              precision    recall  f1-score   support
+
+       angry     0.9844    0.9545    0.9692       198
+     disgust     0.9282    0.9798    0.9533       198
+     fearful     0.9479    0.9192    0.9333       198
+       happy     0.9087    0.9497    0.9287       199
+     neutral     0.9302    0.9174    0.9238       218
+         sad     0.9137    0.9045    0.9091       199
+   surprised     0.9692    0.9545    0.9618       198
+
+    accuracy                         0.9396      1408
+   macro avg     0.9403    0.9400    0.9399      1408
+weighted avg     0.9401    0.9396    0.9396      1408

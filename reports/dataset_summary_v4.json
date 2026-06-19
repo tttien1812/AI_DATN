@@ -1,0 +1,61 @@
+{
+  "total_original_files": 3840,
+  "split_config": {
+    "test_size": 0.2,
+    "val_size_from_train": 0.1,
+    "random_state": 42,
+    "augment_per_train_sample": 1
+  },
+  "all_by_label": {
+    "neutral": 688,
+    "happy": 592,
+    "sad": 592,
+    "angry": 592,
+    "fearful": 592,
+    "disgust": 592,
+    "surprised": 192
+  },
+  "train_original_by_label": {
+    "sad": 426,
+    "happy": 426,
+    "angry": 426,
+    "fearful": 426,
+    "neutral": 495,
+    "disgust": 426,
+    "surprised": 139
+  },
+  "val_original_by_label": {
+    "sad": 47,
+    "neutral": 55,
+    "angry": 48,
+    "happy": 47,
+    "disgust": 48,
+    "fearful": 48,
+    "surprised": 15
+  },
+  "test_original_by_label": {
+    "neutral": 138,
+    "surprised": 38,
+    "fearful": 118,
+    "happy": 119,
+    "disgust": 118,
+    "angry": 118,
+    "sad": 119
+  },
+  "all_by_dataset": {
+    "RAVDESS": 1440,
+    "TESS": 2400
+  },
+  "train_original_by_dataset": {
+    "RAVDESS": 1045,
+    "TESS": 1719
+  },
+  "val_original_by_dataset": {
+    "TESS": 203,
+    "RAVDESS": 105
+  },
+  "test_original_by_dataset": {
+    "RAVDESS": 290,
+    "TESS": 478
+  }
+}

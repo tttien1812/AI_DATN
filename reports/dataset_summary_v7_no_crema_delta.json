@@ -1,0 +1,74 @@
+{
+  "total_original_files": 7040,
+  "split_config": {
+    "test_size": 0.2,
+    "val_size_from_train": 0.1,
+    "random_state": 42,
+    "augment_per_train_sample": 1,
+    "feature_type": "MFCC + Delta + Delta-Delta",
+    "feature_shape": [
+      174,
+      120
+    ],
+    "datasets_used": [
+      "RAVDESS",
+      "TESS"
+    ],
+    "datasets_excluded": [
+      "CREMA_D"
+    ],
+    "learning_rate": 0.001
+  },
+  "all_by_label": {
+    "neutral": 1088,
+    "happy": 992,
+    "sad": 992,
+    "angry": 992,
+    "fearful": 992,
+    "disgust": 992,
+    "surprised": 992
+  },
+  "train_original_by_label": {
+    "neutral": 783,
+    "fearful": 714,
+    "angry": 714,
+    "happy": 714,
+    "disgust": 715,
+    "sad": 714,
+    "surprised": 714
+  },
+  "val_original_by_label": {
+    "neutral": 87,
+    "angry": 80,
+    "fearful": 80,
+    "sad": 79,
+    "surprised": 80,
+    "disgust": 79,
+    "happy": 79
+  },
+  "test_original_by_label": {
+    "fearful": 198,
+    "surprised": 198,
+    "disgust": 198,
+    "happy": 199,
+    "sad": 199,
+    "neutral": 218,
+    "angry": 198
+  },
+  "all_by_dataset": {
+    "RAVDESS": 1440,
+    "TESS": 5600
+  },
+  "train_original_by_dataset": {
+    "TESS": 4002,
+    "RAVDESS": 1066
+  },
+  "val_original_by_dataset": {
+    "TESS": 467,
+    "RAVDESS": 97
+  },
+  "test_original_by_dataset": {
+    "RAVDESS": 277,
+    "TESS": 1131
+  }
+}
